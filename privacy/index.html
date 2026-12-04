@@ -22,7 +22,7 @@ a{color:#8a2b1d}
 </head>
 <body><div class="w">
 <header><b>Detektivní kroky / Detective Steps</b></header>
-<nav id="nav"><button data-l="cs" class="on">Čeština</button><button data-l="en">English</button><button data-l="de">Deutsch</button><button data-l="pl">Polski</button></nav>
+<nav id="nav"><button data-l="cs" class="on">Čeština</button><button data-l="sk">Slovenčina</button><button data-l="en">English</button><button data-l="de">Deutsch</button><button data-l="pl">Polski</button></nav>
 
 <section id="cs" class="on">
 <h1>Zásady ochrany soukromí</h1>
@@ -45,6 +45,29 @@ a{color:#8a2b1d}
 <p>Podle GDPR máš právo na přístup k údajům, jejich opravu a výmaz a právo vznést námitku. Údaje v telefonu máš plně pod kontrolou. Ohledně reklam se můžeš obrátit i na Google. Se stížností se můžeš obrátit na Úřad pro ochranu osobních údajů (<a href="https://uoou.gov.cz">uoou.gov.cz</a>).</p>
 <h2>Změny</h2>
 <p>Při změně zásad aktualizujeme tuto stránku a datum platnosti.</p>
+</section>
+
+<section id="sk">
+<h1>Zásady ochrany súkromia</h1>
+<p class="muted">Platné od 1. 12. 2026 · aktualizované 4. 12. 2026 (ukladanie do cloudu)</p>
+<p>Tieto zásady opisujú, ako mobilná hra <b>Detektívne kroky</b> (Wyrmage Games) narába s údajmi.</p>
+<h2>Prevádzkovateľ</h2>
+<p>Lukáš Uher – Wyrmage Games, IČO 30314453, nám. B. Němcové 661, Ostrava, Česká republika. Kontakt: <a href="mailto:wyrmage.games@gmail.com">wyrmage.games@gmail.com</a></p>
+<h2>Údaje uložené v telefóne</h2>
+<p>Postup v hre, hviezdy, nastavenia, meno a obrázok profilu sa ukladajú len v telefóne. Sami ich nikam neodosielame a hra nemá vlastné účty ani registráciu. Výnimkou je ukladanie do cloudu cez Hry Google Play opísané nižšie. Zmažeš ich voľbou „Zmazať celý postup“ v Nastaveniach alebo odinštalovaním hry.</p>
+<h2>Ukladanie do cloudu (Hry Google Play)</h2>
+<p>Ak si v telefóne prihlásený do Hier Google Play, hra sa k nim pri spustení pripojí a tvoj postup ukladá pomocou funkcie <b>Uložené hry</b> (Saved Games). Ukladajú sa vyriešené úrovne, hviezdy, najlepšie časy, meno a obrázok profilu a štatistiky pre odznaky. Nápovede ani nákupy sa neukladajú. Údaje ukladá Google k tvojmu účtu Google, takže sa postup po preinštalovaní hry alebo na inom telefóne obnoví. Hra od Googlu dostáva tvoje herné meno a identifikátor hráča, aby vedela, čí postup načítať; meno zobrazí len v Nastaveniach. Na vlastný server nič neposielame a k tvojim uloženým údajom nemáme prístup.</p>
+<p>Ukladanie môžeš vypnúť v Nastaveniach hry. Voľba „Zmazať celý postup“ zmaže aj kópiu v cloude. Účet a údaje Hier Google Play môžeš spravovať a zmazať v nastaveniach Hier Google Play alebo účtu Google. Právnym základom je poskytnutie funkcie, ktorú používaš (čl. 6 ods. 1 písm. b GDPR). Ako Google spracúva údaje: <a href="https://policies.google.com/privacy">Pravidlá ochrany súkromia Google</a>.</p>
+<h2>Reklamy</h2>
+<p>Hra zobrazuje reklamy cez službu Google AdMob. Google môže na tento účel spracúvať reklamný identifikátor zariadenia, približnú polohu odvodenú z IP adresy, informácie o zariadení a o interakcii s reklamami. Slúži to na zobrazovanie a meranie reklám a na prevenciu podvodov. V EÚ sa pri prvom spustení zobrazí dialóg, v ktorom rozhodneš, či súhlasíš s personalizovanými reklamami; voľbu môžeš kedykoľvek zmeniť v Nastaveniach hry. Podrobnosti: <a href="https://policies.google.com/technologies/partner-sites">Ako Google používa údaje</a>. Po zakúpení plnej verzie alebo „Bez reklám“ sa reklamy medzi hrami nezobrazujú; reklamy za nápovedu si púšťaš len sám.</p>
+<h2>Nákupy</h2>
+<p>Nákupy v aplikácii spracúva Google Play. Platobné údaje nevidíme ani neukladáme; hra dostane len potvrdenie, čo bolo zakúpené.</p>
+<h2>Deti</h2>
+<p>Hra nie je určená deťom mladším ako 13 rokov a vedome od nich nezbierame žiadne údaje.</p>
+<h2>Tvoje práva</h2>
+<p>Podľa GDPR máš právo na prístup k údajom, ich opravu a vymazanie a právo namietať. Údaje v telefóne máš plne pod kontrolou. Ohľadom reklám sa môžeš obrátiť aj na Google. So sťažnosťou sa môžeš obrátiť na český Úrad pro ochranu osobních údajů (<a href="https://uoou.gov.cz">uoou.gov.cz</a>) alebo na Úrad na ochranu osobných údajov Slovenskej republiky (<a href="https://dataprotection.gov.sk">dataprotection.gov.sk</a>).</p>
+<h2>Zmeny</h2>
+<p>Pri zmene zásad aktualizujeme túto stránku a dátum platnosti.</p>
 </section>
 
 <section id="en">
@@ -121,7 +144,7 @@ const nav = document.getElementById('nav');
 function show(l) { document.querySelectorAll('section').forEach(s => s.classList.toggle('on', s.id === l)); nav.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.l === l)); document.documentElement.lang = l; }
 nav.onclick = e => { const b = e.target.closest('button'); if (b) { show(b.dataset.l); history.replaceState(null, '', '#' + b.dataset.l); } };
 const h = location.hash.slice(1), nl = (navigator.language || '').slice(0, 2);
-show(['cs', 'en', 'de', 'pl'].includes(h) ? h : ['cs', 'en', 'de', 'pl'].includes(nl) ? nl : 'en');
+show(['cs', 'sk', 'en', 'de', 'pl'].includes(h) ? h : ['cs', 'sk', 'en', 'de', 'pl'].includes(nl) ? nl : 'en');
 </script>
 </body>
 </html>
